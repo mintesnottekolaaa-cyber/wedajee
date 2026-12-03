@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YE WEDAJ SETOTA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div id="start-overlay">
+  <div class="start-card">
+    <div class="heart-icon">❤️</div>
+    <p class="start-subtitle">YEHE LANTE NW ዝግጁ neh
+      REBI?</p>
+    <button id="start-btn" type="button">Start</button>
+  </div>
+</div>
+  <div id="canvas-container"></div>
+
+  <header class="top-banner">
+    <h1 id="page-title">REBI!</h1>
+    <p id="page-subtitle">SEMAETU KE KIFU NEGER YETEBKIH</p>
+  </header>
+
+  <nav class="nav-bar">
+    <button type="button" data-section="memories">ፎቶዎች</button>
+    <button type="button" data-section="message">መልዕክት</button>
+    <button type="button" data-section="music">ሙዚቃ</button>
+  </nav>
+
+  <main class="content-panel" id="content-panel">
+    <button id="close-panel-btn" class="panel-close-btn" type="button" aria-label="ዝጋ">×</button>
+    <section id="section-memories" class="section active">
+      <h2>ትዝታዎች</h2>
+      <div id="photo-gallery" class="photo-gallery"></div>
+    </section>
+
+    <section id="section-message" class="section">
+      <h2>WEDAJINET</h2>
+      <p id="gift-message">
+     'ወንድምዬ ወንድም አለም 
+     ብነግርህ ነገሩ አይበቃም 
+     ደግሞም አያምር አያመረቃም
+     ብፅፈው ወረቀት ያልቃል
+     ቢሳል ቀለም ይለቃል
+     ወንድምነትን ወዳጅነት እኛ ከኖርነው ይበቃል
+     ሀውልት ሆኖ ይዘልቃል
+     ብቻ ዝም ብለን አንተ አንቺ አንተ ተባብለን
+     ከሩቁ ለሚያየን የማይዋደዱ ነገረኞች መሰልን
+     ዝም ብለን ብቻ ዝም ብለን ኖረን
+     በተጋራነው ዘመን ተሳስረን
+     ኧረ ምን ቀረን
+     አንተ ማለት REBI ብዬ ከጀመርኩኝ
+     ብዙ ውለታህ ረሳለው እሳሳታለውኝ
+     ምንም አልልህም
+     ቃል ብናገር ከንቱ ላንተም አይገርምህም
+     ወንድም አለም ያው ነው
+     ያው እንደምታውቀኝ
+     አንድ ወንድም አለኝ የማታሳቅቀኝ
+     ብቻ ብቻ ብቻ
+     በመኖር ይገለጥ ያንተ እና የኔ ነገር
+     ፍቅር ይቀንሳል አንዳንዴ መናገር
+     REBI EWNETEGNA WEDAJE NEH KE FETARI BET YAGEGNEHU MENGED MERYE NEH MARYAMN ERASEN ENDAGEGN NW YEREDAHEGN MNALBAT MN 
+     ADEREGELH NW LETL TECHLALE GIN REBI ERASEN ENDAYI ENDAGEGN NW YEREDHEGN MINTE EKO MNM ALAMA MNM FELAGOT
+     BEKA MN LEBEL MNM MNM YELELEW SEW NEBER GIN EGZIABEHER YEMESGEN ERASUN BANTE GELTSO HIWETEN ASAMERAT 
+     BECHA FETARI HULEM KEFITHE YEKDDEM HIWETHEN ALGA BALGA YADRGELH LEHULUM NEGER EGZIABHER YEMESGEN'
+      </p>
+    </section>
+
+    <section id="section-music" class="section">
+      <h2>ሙዚቃ</h2>
+      <audio id="bg-audio" controls preload="metadata"></audio>
+      <div id="track-list" class="track-list"></div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
