@@ -272,11 +272,11 @@ function createBoard(title, subtitle, accentColor, x, z, rotY, panelType) {
     });
   } else if (panelType === 'songs') {
     const boardSongs = [
-      '1. 🎵 Song 1 (መዝሙር 1)',
-      '2. 🎵 Song 2 (መዝሙር 2)',
-      '3. 🎵 Song 3 (መዝሙር 3)',
-      '4. 🎵 Song 4 (መዝሙር 4)',
-      '5. 🎵 Song 5 (መዝሙር 5)'
+      '1. 🎵 song 1 (መዝሙር 1)',
+      '2. 🎵 song 2 (መዝሙር 2)',
+      '3. 🎵 song 3 (መዝሙር 3)',
+      '4. 🎵 song 4 (መዝሙር 4)',
+      '5. 🎵 song 5 (መዝሙር 5)'
     ];
     boardSongs.forEach((songText, i) => {
       const by = 135 + i * 115;
@@ -621,11 +621,11 @@ if (trackListEl) {
 }
 
 const songsList = [
-  { title: 'Song 1', file: 'song1.mp3' },
-  { title: 'Song 2', file: 'song2.mp3' },
-  { title: 'Song 3', file: 'song3.mp3' },
-  { title: 'Song 4', file: 'song4.mp3' },
-  { title: 'Song 5', file: 'song5.mp3' }
+  { title: 'song 1', file: 'song1.mp3' },
+  { title: 'song 2', file: 'song2.mp3' },
+  { title: 'song 3', file: 'song3.mp3' },
+  { title: 'song 4', file: 'song4.mp3' },
+  { title: 'song 5', file: 'song5.mp3' }
 ];
 
 const trackBox = document.getElementById('track-list');
